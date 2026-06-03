@@ -2,3 +2,4 @@
 config/local.yaml
 logs/
 *.log
+db.env
